@@ -90,10 +90,3 @@ La configuration par défaut de `longueur.hpp` prévoit 11 250 fenêtres. Pour r
 | `simulateur/` | Préparation et tests des flux simulés |
 | `scripts/` | Préparation des références et exécution des contrôles PC |
 | `tests/` | Intégration, couverture, performances et vérification formelle |
-
-## Limites de validation
-
-- Le banc utilise des enregistrements rejoués. L’évaluation sur de nouvelles acquisitions indépendantes des cinq classes est à réaliser. Le modèle final a été entraîné sur 21 570 fenêtres issues de 1 438 enregistrements.
-- L’essai d’une heure laisse ouverte l’exigence d’endurance de 24 h. Les résultats montrent la version de référence testée sur carte.
-- La couverture PC après nettoyage atteint 164 lignes sur 172, soit 95,35 % sur `temporel.c`, `frequentiel.c` et `model.hpp`. Ces tests utilisent une FFT de substitution et un compteur de cycles simulé
-- La détection exhaustive des anomalies de séquence, le chronométrage des 20 transitions tactiles et le délai de retrait du diagnostic après perte du signal sont  à documenter sur cible.
