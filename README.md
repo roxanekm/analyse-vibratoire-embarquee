@@ -12,10 +12,10 @@ https://github.com/user-attachments/assets/48fa94ce-b74f-4d76-9bf0-6cbae2932edc
 
 ## Du signal au diagnostic
 
-1. **PC · C++17** — L’émetteur envoie les données par TCP. Une fenêtre contient 4 096 échantillons par voie à 12,8 kHz, soit 320 ms de signal réparties en 128 trames.
-2. **Cortex-A7 · Linux** — Le serveur reçoit les trames et dialogue avec le Cortex-M4 via RPMsg et OpenAMP.
-3. **Cortex-M4 · C et FreeRTOS** — Le firmware calcule 12 indicateurs par axe, dont la valeur efficace, le facteur de crête, la fréquence dominante et la répartition de l’énergie dans cinq bandes. La FFT utilise CMSIS-DSP.
-4. **Cortex-A7 · C++17** — Le programme normalise les 72 indicateurs et exécute un SVM à noyau RBF. L’interface GTK affiche le diagnostic sous Weston. Le journal distingue les décisions, les rejets et les interruptions.
+1. **PC · C++17** L’émetteur envoie les données par TCP. Une fenêtre contient 4 096 échantillons par voie à 12,8 kHz, soit 320 ms de signal réparties en 128 trames.
+2. **Cortex-A7 · Linux** Le serveur reçoit les trames et dialogue avec le Cortex-M4 via RPMsg et OpenAMP.
+3. **Cortex-M4 · C et FreeRTOS** Le firmware calcule 12 indicateurs par axe, dont la valeur efficace, le facteur de crête, la fréquence dominante et la répartition de l’énergie dans cinq bandes. La FFT utilise CMSIS-DSP.
+4. **Cortex-A7 · C++17** Le programme normalise les 72 indicateurs et exécute un SVM à noyau RBF. L’interface GTK affiche le diagnostic sous Weston. Le journal distingue les décisions, les rejets et les interruptions.
 
 ## Essayer sur PC sans carte
 
