@@ -10,7 +10,7 @@ Démonstration du diagnostic vibratoire sur STM32MP1, classification des états 
 
 https://github.com/user-attachments/assets/48fa94ce-b74f-4d76-9bf0-6cbae2932edc
 
-## Du signal au diagnostic
+## Du signal au diagnostic 
 
 1. **PC · C++17** L’émetteur envoie les données par TCP. Une fenêtre contient 4 096 échantillons par voie à 12,8 kHz, soit 320 ms de signal réparties en 128 trames.
 2. **Cortex-A7 · Linux** Le serveur reçoit les trames et dialogue avec le Cortex-M4 via RPMsg et OpenAMP.
