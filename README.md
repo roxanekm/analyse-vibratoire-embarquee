@@ -4,6 +4,12 @@ Ce démonstrateur classe des signaux vibratoires sur une carte STM32MP157F-DK2. 
 
 Les cinq classes sont le fonctionnement normal, le balourd, le désalignement horizontal, le désalignement vertical et les défauts de roulement étudiés sur le palier 1 (`underhang`).
 
+## Démonstration
+
+Démonstration du diagnostic vibratoire sur STM32MP1, classification des états du moteur, visualisation des signaux, analyse fréquentielle et supervision tactile.
+
+https://github.com/user-attachments/assets/48fa94ce-b74f-4d76-9bf0-6cbae2932edc
+
 ## Du signal au diagnostic
 
 1. **PC · C++17** — L’émetteur envoie les données par TCP. Une fenêtre contient 4 096 échantillons par voie à 12,8 kHz, soit 320 ms de signal réparties en 128 trames.
